@@ -1,0 +1,1 @@
+* go to twilio and make them a phone number. save it to the company in the db. the sms needs a hook to be set on twilio - site.com/api/v1/hooks/messenger
